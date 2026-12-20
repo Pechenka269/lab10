@@ -42,7 +42,7 @@ java -cp out university.Main
 
 ### Диаграмма прецедентов
 
-![Use Case](diagrams/use-cases.png)
+![Use Case](diagrams/Use-cases.png)
 
 Прецеденты и методы, которые их реализуют:
 
@@ -60,10 +60,10 @@ java -cp out university.Main
 
 Прецедент «Включить сотрудника в проект».
 
-![Sequence](diagrams/sequence-uc5.png)
+![Sequence](diagrams/Sequence-uc5.png)
 
 ### Диаграмма активностей
 
 Тот же прецедент.
 
-![Activity](diagrams/activity-uc5.png)
+![Activity](diagrams/Activity-uc5.png)
